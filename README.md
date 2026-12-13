@@ -26,7 +26,7 @@ This project aims to simplify data retrieval and reporting without the need for 
 4. Paste it into your SQL Editor.
 5. Click **Run** to execute the query.
 
-## data migration
+## Data migration
 
 <p align="center">
   <img src="https://media.licdn.com/dms/image/v2/D5622AQFJDt_YhNu-Tw/feedshare-shrink_1280/B56Z.hFmJZHcAQ-/0/1785114027018?e=1798675200&v=beta&t=HfDLUJ3qEBtUa67jMfoMzuvzaj2D2kDE6UIX0jpO5KU" width="100%" alt="data migration" />
