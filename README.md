@@ -26,8 +26,8 @@ This project aims to simplify data retrieval and reporting without the need for 
 4. Paste it into your SQL Editor.
 5. Click **Run** to execute the query.
 
-## Preview
+## data migration
 
 <p align="center">
-  <img src="https://res.cloudinary.com/dpa96jvla/image/upload/v1793495818/%E0%B8%AA%E0%B8%81%E0%B8%A3%E0%B8%B5%E0%B8%99%E0%B8%8A%E0%B9%87%E0%B8%AD%E0%B8%95_2026-11-01_081046_s69bi9.png" width="100%" alt="MOPH Open Data Dashboard" />
+  <img src="https://media.licdn.com/dms/image/v2/D5622AQFJDt_YhNu-Tw/feedshare-shrink_1280/B56Z.hFmJZHcAQ-/0/1785114027018?e=1798675200&v=beta&t=HfDLUJ3qEBtUa67jMfoMzuvzaj2D2kDE6UIX0jpO5KU" width="100%" alt="data migration" />
 </p>
